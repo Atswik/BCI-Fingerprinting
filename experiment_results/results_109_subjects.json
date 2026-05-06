@@ -1,0 +1,22 @@
+{
+    "metadata": {
+        "n_subjects": 109,
+        "epochs_trained": 75,
+        "random_chance_id": 0.9174,
+        "random_chance_util": 50.0
+    },
+    "results": {
+        "Clinical Baseline (64 Channels)": {
+            "Privacy_Risk": 68.35365853658537,
+            "Utility_Preserved": 67.13414634146342
+        },
+        "Emotiv EPOC X (14 Channels)": {
+            "Privacy_Risk": 62.80487804878049,
+            "Utility_Preserved": 59.146341463414636
+        },
+        "Muse Headband (4 Channels)": {
+            "Privacy_Risk": 40.457317073170735,
+            "Utility_Preserved": 53.56707317073171
+        }
+    }
+}
